@@ -1,0 +1,27 @@
+.social-group a img {
+  height: 24px;
+  width: 24px;
+  transition: 0.3s ease;
+}
+.social-group .f:hover {
+    background: linear-gradient(90deg, #1877f2, #0a5bd7);
+}
+.social-group .i:hover {
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+}
+.social-group .l:hover {
+    background: linear-gradient(90deg, #0a66c2, #004182);
+}
+.social-group .m:hover{
+    background: linear-gradient(90deg, #d93025 25%, #fbbc05 25%, #fbbc05 50%, #34a853 50%, #34a853 75%, #4285f4 75%);
+}
+body::-webkit-scrollbar{
+    display: none;
+}
+input,textarea{
+    outline: none;
+}
+.pavan-img{
+    border-radius: 30px;
+    height: 350px;
+}
